@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "fun.narysultan.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SplashOverlayMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
