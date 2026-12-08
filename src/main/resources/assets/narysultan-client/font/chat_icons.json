@@ -1,0 +1,49 @@
+{
+  "providers": [
+    {
+      "ascent": 7,
+      "chars": [
+        "\uE046"
+      ],
+      "file": "narysultan-client:admin.png",
+      "height": 8,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "\uE047"
+      ],
+      "file": "narysultan-client:moder.png",
+      "height": 8,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "\uE048"
+      ],
+      "file": "narysultan-client:helper.png",
+      "height": 8,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "\uE049"
+      ],
+      "file": "narysultan-client:premium.png",
+      "height": 8,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "\uE04A"
+      ],
+      "file": "narysultan-client:tester.png",
+      "height": 8,
+      "type": "bitmap"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "narysultan",
+  "version": "${version}",
+  "name": "MerySultan",
+  "description": "MerySultan Client for Fabric 1.21.11",
+  "authors": ["c4"],
+  "icon": "assets/narysultan-client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "narysultan.fabric.NarysultanMod"
+    ]
+  },
+  "mixins": [
+    "narysultan.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
